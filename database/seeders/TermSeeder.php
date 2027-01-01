@@ -1,0 +1,2 @@
+<?php
+ namespace Database\Seeders; use App\Models\Term; use App\Models\AcademicYear; use Illuminate\Database\Seeder; use Illuminate\Support\Facades\DB; class TermSeeder extends Seeder { public function run(): void { $year = AcademicYear::where('is_active', true)->first(); if ($year) { DB::statement('SET FOREIGN_KEY_CHECKS=0;'); Term::truncate(); DB::statement('SET FOREIGN_KEY_CHECKS=1;'); Term::create([ 'academic_year_id' => $year->id, 'name' => 'الفترة الأولى', ]); Term::create([ 'academic_year_id' => $year->id, 'name' => 'الفترة الثانية', ]); } } } 

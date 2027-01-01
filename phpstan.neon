@@ -1,0 +1,15 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app/
+        - database/
+        - config/
+        - routes/
+    level: 5
+    ignoreErrors:
+        - '#PHPDoc tag @throws with an unknown class#'
+    excludePaths:
+        - ./*/*/file_that_contains_errors.php
+    checkMissingIterableValueType: false

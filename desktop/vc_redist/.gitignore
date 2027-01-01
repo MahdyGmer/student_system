@@ -1,0 +1,4 @@
+# ملف VC Redist كبير الحجم (~24MB) — لا يُرفع في Git
+# يجب وضعه يدوياً في هذا المجلد عند الإعداد للتوزيع
+# التنزيل من: https://aka.ms/vs/17/release/vc_redist.x64.exe
+vc_redist.x64.exe
